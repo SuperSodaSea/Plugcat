@@ -5,9 +5,9 @@ import scalalib._
 
 object `package` extends build.Module {
     def mvnDeps = Seq(
-        mvn"org.chipsalliance::chisel:7.0.0",
+        mvn"org.chipsalliance::chisel:7.17.0",
     )
     def scalacPluginMvnDeps = Seq(
-        mvn"org.chipsalliance:::chisel-plugin:7.0.0",
+        mvn"org.chipsalliance:::chisel-plugin:7.17.0",
     )
 }

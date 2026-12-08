@@ -4,7 +4,7 @@ import mill._
 import scalalib._
 
 trait Module extends ScalaModule {
-    def scalaVersion = "2.13.16"
+    def scalaVersion = "2.13.18"
     def scalacOptions = super.scalacOptions() ++ Seq(
         "-unchecked",
         "-deprecation",
